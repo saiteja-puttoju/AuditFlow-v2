@@ -1,0 +1,8 @@
+{
+  "name": "EscrowCommand Server",
+  "description": "Supabase SQL and Next.js Server Actions for EscrowCommand payment gateway ops tier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
